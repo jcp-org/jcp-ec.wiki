@@ -3,7 +3,7 @@
 
 Version 2.1 of the EC Standing Rules will modify our rules for attendance at face-to-face meetings. Remote observers will be permitted in "read-only" mode but unless a member attends in person they will be counted as absent.
 
-The review period for these changes will close on June 30 2012. Please comment on the proposed changes by logging an issue - or by commenting on an existing issue - in <a href="http://java.net/jira/browse/JCP_EC">our Issue Tracker</a>.
+The review period for these changes will close on June 30 2012. Please comment on the proposed changes by logging an issue - or by commenting on an existing issue - in <a href="https://github.com/jcp-org/jcp-ec/issues">our Issue Tracker</a>.
 
 
 
